@@ -1,0 +1,34 @@
+{
+  "name": "local-git-ssh",
+  "version": "1.1.0",
+  "private": true,
+  "author": "Xeran",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "Git / SSH", "en": "Git / SSH" },
+    "icon": "fork",
+    "contributes": {
+      "composer.strip": [
+        { "id": "git-status", "icon": "fork", "panel": "git-panel" }
+      ],
+      "panels": [
+        {
+          "id": "git-panel",
+          "title": { "zh": "Git 控制台", "en": "Git console" },
+          "icon": "fork",
+          "placement": ["features", "chat.panel"]
+        }
+      ]
+    }
+  }
+}
