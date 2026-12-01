@@ -368,8 +368,8 @@ export function apply (ctx) {
               const r = await createKey(mail)
               cached = { ok: null, user: '', text: '密钥已更换，请重新检测' }
               return {
-                toast: r.ok ? '公钥已创建' : '创建失败',
-                ...(r.ok ? { copy: r.out, insert: r.out.slice(0, 2000) } : { insert: r.out.slice(0, 2000) }),
+                toast: r.ok ? '公钥已创建并复制' : '创建失败',
+                ...(r.ok ? { copy: r.out } : { insert: r.out.slice(0, 2000) }),
               }
             },
           }
