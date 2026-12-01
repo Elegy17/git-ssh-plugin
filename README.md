@@ -1,4 +1,4 @@
-# Git / SSH 控制台插件
+# Git 控制台插件
 
 作者：Xeran · 版本：1.1.0
 
@@ -33,7 +33,7 @@ dsh plugin --profile web add "$HOME/.dsh/dsh-go/plugins/local-git-ssh"
 
 也可以把下面这段发给 AI 让它装：
 
-> 我解压了 Git/SSH 插件包，帮我装好：
+> 我解压了 Git 控制台插件包，帮我装好：
 > 1. local-git-ssh 放到 ~/.dsh/dsh-go/plugins/
 > 2. skills/git-ssh 放到 ~/.dsh/skills/
 > 3. 执行 dsh plugin --profile web add ~/.dsh/dsh-go/plugins/local-git-ssh

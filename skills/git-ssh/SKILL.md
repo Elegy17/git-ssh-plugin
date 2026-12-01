@@ -1,10 +1,10 @@
 ---
 name: git-ssh
-description: 配合 dsh-go 的 Git/SSH 插件（local-git-ssh）使用：把用户在面板里选中的仓库翻译成 /root/workspace 下的真实路径，处理「删那个 README」「拉取一下」「推上去」这类没写全路径的本地仓库操作。用户提到插件里选的仓库、本地仓库文件、工作目录仓库，或只说文件名没给路径时先加载。Do not use for GitHub account actions (creating remote repos, tokens) — those are not what this plugin or skill does.
+description: 配合 dsh-go 的 Git 控制台插件（local-git-ssh，原 Git/SSH 插件）使用：把用户在面板里选中的仓库翻译成 /root/workspace 下的真实路径，处理「删那个 README」「拉取一下」「推上去」这类没写全路径的本地仓库操作。用户提到插件里选的仓库、本地仓库文件、工作目录仓库，或只说文件名没给路径时先加载。Do not use for GitHub account actions (creating remote repos, tokens) — those are not what this plugin or skill does.
 whenToUse: The user refers to a selected repo, a repo file, or asks to pull/push/delete/clone a local repo without a full path. Not for general chat, and not for GitHub website/account work.
 ---
 
-# Git / SSH 插件配套技能
+# Git 控制台插件配套技能
 
 把用户在 dsh-go 面板里选中的仓库，落到 `/root/workspace` 的真实路径上。用户只说文件名、没说哪个仓库时，先查选择状态，不要凭记忆猜。
 

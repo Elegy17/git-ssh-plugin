@@ -15,7 +15,7 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "Git / SSH", "en": "Git / SSH" },
+    "title": { "zh": "Git 控制台", "en": "Git Console" },
     "icon": "fork",
     "contributes": {
       "composer.strip": [

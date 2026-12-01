@@ -1,4 +1,4 @@
-// DSH Go 原生插件：Git / SSH 控制台
+// DSH Go 原生插件：Git 控制台
 // - 状态条：GitHub 连接状态，点按打开面板
 // - 面板：创建公钥（输入邮箱）、克隆仓库（输入地址）、SSH 检测、仓库拉取/推送/状态
 // 所有 git / ssh 命令都在引擎侧用 child_process 执行。
@@ -236,7 +236,7 @@ export function apply (ctx) {
         return {
         v: 2,
         type: 'stack',
-        title: 'Git / SSH',
+        title: 'Git 控制台',
         children: [
           { type: 'keyValue', items: [['作者', AUTHOR], ['版本', VERSION]] },
           { type: 'metric', label: '连接状态', value: { $: 'data.status' }, tone: { $: 'data.tone' }, caption: { $: 'data.detail' } },
@@ -456,7 +456,7 @@ export function apply (ctx) {
               let commitOut = '无新改动'
               if (st.out) {
                 const opts = ['-C', dir, '-c', `user.name=${AUTHOR}`, '-c', 'user.email=xeran@local']
-                const c = await run('git', [...opts, 'commit', '-m', 'update via Git/SSH panel'], 20000)
+                const c = await run('git', [...opts, 'commit', '-m', 'update via Git console panel'], 20000)
                 if (!c.ok) {
                   return { toast: '提交失败', patch: repoInfoPatched(`${selected}：提交失败 ${c.out}`.slice(0, 300)) }
                 }
